@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Saksham Sharma
+Aspiring Cybersecurity Professional | Future Japan Tech Student 🇯🇵
 
-<!--
-**sakshams-tech/sakshams-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Goal:
+→ Study B.Tech CS in Japan (University of Aizu ICTG)
+→ Build a career in cybersecurity
 
-Here are some ideas to get you started:
+Current Focus:
+- Networking (Cisco NetAcad + Professor Messer)
+- Linux fundamentals
+- OverTheWire Bandit
+- Japanese (JLPT N5 → N3)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+- Android Home Lab (ADB-based testing setup)
+- Cybersecurity Learning Repository
