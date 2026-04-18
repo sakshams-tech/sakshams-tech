@@ -14,3 +14,4 @@ Current Focus:
 Projects:
 - Android Home Lab (ADB-based testing setup)
 - Cybersecurity Learning Repository
+- Computer Science
