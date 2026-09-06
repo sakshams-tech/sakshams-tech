@@ -1,4 +1,4 @@
-Hi, I'm Saksham Sharma
+Hi, I'm Saksham Sharma. 
 High school student targeting a BS in Computer Science. Focused on applied mathematics, Data Science, and Machine Learning.
 
 Current Execution Stack:
