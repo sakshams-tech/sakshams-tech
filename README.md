@@ -1,17 +1,7 @@
 Hi, I'm Saksham Sharma
-Aspiring Cybersecurity Professional | Future Japan Tech Student 🇯🇵
+High school student targeting a BS in Computer Science. Focused on applied mathematics, Data Science, and Machine Learning.
 
-Goal:
-→ Study B.Tech CS in Japan (University of Aizu ICTG)
-→ Build a career in cybersecurity
-
-Current Focus:
-- Networking (Cisco NetAcad + Professor Messer)
-- Linux fundamentals
-- OverTheWire Bandit
-- Japanese (JLPT N5 → N3)
-
-Projects:
-- Android Home Lab (ADB-based testing setup)
-- Cybersecurity Learning Repository
-- Computer Science
+Current Execution Stack:
+- Academics: CBSE Class 12 (PCM)
+- Tech: CS50
+- Language: JLPT N4
